@@ -56,6 +56,7 @@ A compendium of resources for the home buyer who wants to know everything they c
 
 ### Calculators
 - [BankRate: Mortgage Rates](https://www.bankrate.com/mortgages/mortgage-rates/) - A thorough calculator and explainer for comparing mortgage rates.
+- [Z-AX: Mortgage Payment Calculator with Taxes and Insurance](https://z-ax.com/loancalc/mortgage-payment-calculator/) - Free browser calculator that adds yearly property tax and homeowners insurance to principal and interest from home price, down payment percent, rate and term, for a realistic monthly housing cost. Notes that PMI below 20 percent down is not included.
 
 
 ## Down Payments
